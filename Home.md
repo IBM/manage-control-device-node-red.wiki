@@ -70,6 +70,7 @@ As part of this journey, you will:
 
 [https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform](https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform)
 [https://console.bluemix.net/docs/services/IoT/reference/api.html#api_overview](https://console.bluemix.net/docs/services/IoT/reference/api.html#api_overview)
+[https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=](https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=)
 [https://developer.ibm.com/code/journey/detect-voltage-anomalies-in-household-iot-devices/](https://developer.ibm.com/code/journey/detect-voltage-anomalies-in-household-iot-devices/)
 [https://www.coursera.org/learn/exploring-visualizing-iot-data?cm_mc_uid=&cm_mc_sid_50200000=](https://www.coursera.org/learn/exploring-visualizing-iot-data?cm_mc_uid=&cm_mc_sid_50200000=)
-[https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=](https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=)
+
