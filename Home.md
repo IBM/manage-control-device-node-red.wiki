@@ -33,6 +33,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Flow
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
+![Node-Red flow image](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot-flow.PNG)
 
 ## Architecture
 
