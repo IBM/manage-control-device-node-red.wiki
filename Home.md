@@ -1,6 +1,6 @@
 ## Short Name
 
-Transform the way you do device management using Internet of Things
+Design and code with the best and fastest tools using IBM's Node-Red and Internet of Things.
 
 ## Short Description
 
@@ -17,15 +17,19 @@ This journey take you step-by-step, through the process of connecting devices to
 
 We will set up a connected motor that is simulated and use it to send IoT data to Watson Data Platform. No skill level is needed as long as you're determined of accessing the world of fun - the IoT.
 
+This sample code displays a Node-Red based web page that will send commands and receive data. You can check the chart to see the real-time streaming of the device data or you can take it to do some Analytics sampling on the device performance.
+
 ## Authors
 * IBM Watson IoT Team
 
 ## Code
 
 * [https://github.com/IBM/simulate-iot](https://github.com/IBM/simulate-iot)
+- Please let us know what you think about this project. Comment on it, [open issues](https://github.com/hovig/simulate-iot/issues) and/or give us suggestions or reach us out.
 
 ## Demo
-* Adding shortly
+* Live demo - [https://simulate-iot.mybluemix.net/motor](https://simulate-iot.mybluemix.net/motor)
+* Adding more shortly
 
 ## Flow
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
