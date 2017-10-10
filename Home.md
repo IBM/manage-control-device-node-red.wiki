@@ -20,7 +20,7 @@ We will set up a connected motor that is simulated and use it to send IoT data t
 This sample code displays a Node-Red based web page that will send commands and receive data. You can check the chart to see the real-time streaming of the device data or you can take it to do some Analytics sampling on the device performance.
 
 ## Authors
-* IBM Watson IoT Team
+* Hovig Ohannessian
 
 ## Code
 
