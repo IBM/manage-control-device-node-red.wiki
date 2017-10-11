@@ -1,5 +1,5 @@
 ## Short Name
-Manage & control device and its data using Node-Red, Cloudant and Internet of Things Platform.
+Node-Red manage and control IoT device and its data.
 
 ## Short Description
 Build an IoT project and expand it to a real business using IBM Bluemix services and leverage the IoT platform to proactively maintain it. This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as it stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring.
