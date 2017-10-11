@@ -11,7 +11,7 @@ Build an IoT project and expand it to a real business using IBM Bluemix services
 
 ## Introduction
 
-During a hackathon or at an early stage startup companies usually they start with a sampe app such as this and expand to include all other features that makes them different. This sample app will get you started on how to connect devices easily while you're taking care of these hardware. 
+During a hackathon or at an early stage startup companies usually they start with a sample app such as this and expand to include all other features that makes them different. This sample app will get you started on how to connect devices easily while you're taking care of these hardware. 
 
 This journey take you step-by-step, through the process of connecting devices to Watson IoT Platform, monitoring and acting on device data. This scenario involves a simulated motor device - but pick your device of choice.
 
