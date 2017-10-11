@@ -1,9 +1,7 @@
 ## Short Name
-
-Design and code with the best and fastest tools using IBM's Node-Red and Internet of Things.
+Manage & control device and its data using Node-Red, Cloudant and Internet of Things Platform.
 
 ## Short Description
-
 Build an IoT project and expand it to a real business using IBM Bluemix services and leverage the IoT platform to proactively maintain it. This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as it stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring.
 
 ## Offering Type
@@ -24,8 +22,8 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Code
 
-* [https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed)
-- Please let us know what you think about this project. Comment on it, [open issues](https://github.com/hovig/simulate-iot/issues) and/or give us suggestions or reach us out.
+* [https://github.com/IBM/manage-control-device-node-red](https://github.com/IBM/manage-control-device-node-red)
+- Please let us know what you think about this project. Comment on it, [open issues](https://github.com/IBM/manage-control-device-node-red/issues) and/or give us suggestions or reach us out.
 
 ## Demo
 * Live demo - [https://simulate-iot.mybluemix.net/motor](https://simulate-iot.mybluemix.net/motor)
@@ -35,17 +33,17 @@ This sample code displays a Node-Red based web page that will send commands and 
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
 
 ## Architecture
-** _IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/README.md).**
+** _IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md).**
 
-1. To create and deploy this Node-Red IoT simulation app, click on the Deploy to Bluemix button  ![deploy-btn](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/deploy-btn.PNG) or using Cloud Foundry CLI in a terminal
+1. To create and deploy this Node-Red IoT simulation app, click on the Deploy to Bluemix button  ![deploy-btn](https://github.com/IBM/manage-control-device-node-red/blob/master/images/deploy-btn.PNG) or using Cloud Foundry CLI in a terminal
 
-2. After the deploy, open the simulate-iot app url and copy/paste the [json flow](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/flow/flow.json) in the app editor at https://YOUR_APP_NAME.mybluemix.net/red (i.e. https://simulate-iot.mybluemix.net/red)
+2. After the deploy, open the simulate-iot app url and copy/paste the [json flow](https://github.com/IBM/manage-control-device-node-red/blob/master/flow/flow.json) in the app editor at https://YOUR_APP_NAME.mybluemix.net/red (i.e. https://simulate-iot.mybluemix.net/red)
 
 3. Monitor and visualize device data by using the Watson IoT Platform dashboards
-![speed-chart](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/speed-chart.PNG)
+![speed-chart](https://github.com/IBM/manage-control-device-node-red/blob/master/images/speed-chart.PNG)
 
 Make sure you can see these two services available in your Bluemix app: Dashboard -> Connections
-![bluemix-app-connections](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/simulate-iot-bluemix-connections.PNG)
+![bluemix-app-connections](https://github.com/IBM/manage-control-device-node-red/blob/master/images/simulate-iot-bluemix-connections.PNG)
 
 **Included components**
 
@@ -93,7 +91,7 @@ As part of this journey, you will:
           }
         }`
 
-**More detailed instructions can be followed at: [https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed)**
+**More detailed instructions can be followed at: [https://github.com/IBM/manage-control-device-node-red](https://github.com/IBM/manage-control-device-node-red)**
 ## Related links
 
 [https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform](https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform)
