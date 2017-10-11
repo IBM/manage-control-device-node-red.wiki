@@ -24,7 +24,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Code
 
-* [https://github.com/IBM/simulate-iot](https://github.com/IBM/simulate-iot)
+* [https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed)
 - Please let us know what you think about this project. Comment on it, [open issues](https://github.com/hovig/simulate-iot/issues) and/or give us suggestions or reach us out.
 
 ## Demo
