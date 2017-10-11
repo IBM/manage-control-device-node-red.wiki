@@ -63,7 +63,9 @@ Make sure you can see these two services available in your Bluemix app: Dashboar
 ## Blog post 
 With or without a device, the simulated motor device can be replaced with any other device(s) that you want and build on top of what exist in this sample to be customized with your designs. Later more hardware code design will come up, so stay tuned.
 
-Watch the chart in real-time getting updated with every event coming from the app. It's actually going in both directions, events from the Node-Red app to the IBM IoT cloud and vice versa.
+We will set up a connected simulated motor and use it to send IoT data to Watson IoT Platform. This app self-registers a device with the platform and automatically sends well-formatted data. You can start and stop the motor and adjust the speed of the motor. Every change to the motor is sent to Bluemix in the form of an MQTT message that is displayed in the app. You can monitor the motor behavior by using the default dashboard cards. After setup of the card to read the speed event (d.speed), you can watch the chart in real-time how the values get updated with every event change coming in from the app. 
+
+It's actually going in both directions, events from the Node-Red app to the IBM IoT cloud and vice versa.
 
 As part of this journey, you will:
 
@@ -76,8 +78,20 @@ As part of this journey, you will:
 •	Monitor and visualize device data by using the Watson IoT Platform dashboards.
 
 •	Receive the data events in JSON from Cloudant database displayed on the webpage.
+        `{
+          "d":{
+            "id":"motor1",
+            "ts":1507477920588,
+            "ay":1.424,
+            "running":true,
+            "rpm":1.5,
+            "speed":"1",
+            "timestamp":"Sun, 08 Oct 2017 15:52:00 GMT",
+            "msgCount":1
+          }
+        }`
 
-
+More detailed instructions can be followed at: [https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed)
 ## Related links
 
 [https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform](https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform)
