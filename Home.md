@@ -20,7 +20,7 @@ We will set up a connected motor that is simulated and use it to send IoT data t
 This sample code displays a Node-Red based web page that will send commands and receive data. You can check the chart to see the real-time streaming of the device data or you can take it to do some Analytics sampling on the device performance.
 
 ## Authors
-* Hovig Ohannessian
+* [Hovig Ohannessian](https://github.com/hovig)
 
 ## Code
 
@@ -33,24 +33,29 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Flow
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
-![Node-Red flow image](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot-flow.PNG)
 
 ## Architecture
+**> _IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/README.md). **
 
-1. Create and deploy a Node-Red app from Bluemix catalog and Watson IoT Platform organization by using Cloud Foundry CLI
-2. Build and deploy the simulate-iot sample app (copy/paste the flow json in the app editor https://simulate-iot.mybluemix.net/red)
+1. To create and deploy this Node-Red IoT simulation app, click on the Deploy to Bluemix button  ![deploy-btn](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/deploy-btn.PNG) or using Cloud Foundry CLI in a terminal
+
+2. After the deploy, open the simulate-iot app url and copy/paste the [json flow](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/flow/flow.json) in the app editor at https://YOUR_APP_NAME.mybluemix.net/red (i.e. https://simulate-iot.mybluemix.net/red)
+
 3. Monitor and visualize device data by using the Watson IoT Platform dashboards
+![speed-chart](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/speed-chart.PNG)
+
+Make sure you can see these two services available in your Bluemix app: Dashboard -> Connections
+![bluemix-app-connections](https://github.com/IBM/simulate-monitor-conveyor-device-w-NodeRed/blob/master/images/simulate-iot-bluemix-connections.PNG)
 
 **Included components**
 
-* IBM Bluemix
-* Internet of Things Platform
-* Cloudant DB
+* [IBM Bluemix](https://bluemix.net)
+* [Internet of Things Platform](https://internetofthings.ibmcloud.com/#/)
+* [Cloudant DB](https://www.ibm.com/analytics/us/en/technology/cloud-data-services/cloudant/)
 
 **Featured technologies**
 * IoT
 * Node-Red
-* Cloud Foundry
 * Javascript
 * HTML
 * CSS
@@ -62,13 +67,15 @@ Watch the chart in real-time getting updated with every event coming from the ap
 
 As part of this journey, you will:
 
-•	Create and deploy a Watson IoT Platform organization by using Bluemix CLI.
+•	Build and deploy a simulated device sample. 
 
-•	Build and deploy a simulated device sample.
+•	Create and deploy a Watson IoT Platform organization.
 
-•	Connect the simulated motor device to Watson IoT Platform.
+•	Have the simulated motor device connected to Watson IoT Platform. 
 
 •	Monitor and visualize device data by using the Watson IoT Platform dashboards.
+
+•	Receive the data events in JSON from Cloudant database displayed on the webpage.
 
 
 ## Related links
