@@ -33,7 +33,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
 
 ## Architecture
-** _IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md).**
+**_IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md).**
 
 1. To create and deploy this Node-Red IoT simulation app, click on the Deploy to Bluemix button  ![deploy-btn](https://github.com/IBM/manage-control-device-node-red/blob/master/images/deploy-btn.PNG) or using Cloud Foundry CLI in a terminal
 
@@ -42,7 +42,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 3. Monitor and visualize device data by using the Watson IoT Platform dashboards
 ![speed-chart](https://github.com/IBM/manage-control-device-node-red/blob/master/images/speed-chart.PNG)
 
-Make sure you can see these two services available in your Bluemix app: Dashboard -> Connections
+* Make sure you can see these two services available in your Bluemix: Dashboard -> Connections
 ![bluemix-app-connections](https://github.com/IBM/manage-control-device-node-red/blob/master/images/simulate-iot-bluemix-connections.PNG)
 
 **Included components**
@@ -59,11 +59,17 @@ Make sure you can see these two services available in your Bluemix app: Dashboar
 * CSS
 
 ## Blog post 
-Watson IoT Platform provides powerful application access to IoT devices and data to help you rapidly compose analytics applications, visualization dashboards, and mobile IoT apps. The steps that follow will deploy an instance of the Watson IoT Platform service with the name simulate-iot in your Bluemix environment. If you already have a service instance running, you can use that instance with the guide and skip this first step. Just make sure that you use the correct service name and Bluemix space when you proceed through the guides.
+Watson IoT Platform provides powerful application access to IoT devices and data to help you rapidly compose analytics applications, visualization dashboards, and mobile IoT apps. 
+
+The steps in here will show how to deploy an instance of a Node-Red app named simulate-iot (or a name of your choice) with Watson IoT Platform service in your Bluemix environment. If you already have a service instance running, you can use that instance with the guide and skip this first step. Just make sure that you use the correct service name and Bluemix space when you proceed through the guides.
 
 With or without a device, the simulated motor device can be replaced with any other device(s) that you want and build on top of what exist in this sample to be customized with your designs. Later more hardware code design will come up, so stay tuned.
 
-We will set up a connected simulated motor and use it to send IoT data to Watson IoT Platform. This app self-registers a device with the platform and automatically sends well-formatted data. You can start and stop the motor and adjust the speed of the motor. Every change to the motor is sent to Bluemix in the form of an MQTT message that is displayed in the app. You can monitor the motor behavior by using the default dashboard cards. After setup of the card to read the speed event (d.speed), you can watch the chart in real-time how the values get updated with every event change coming in from the app. 
+We will set up a connected simulated motor and use it to send IoT data to Watson IoT Platform. This app self-registers a device with the platform and automatically sends well-formatted data. 
+
+You can start and stop the motor and adjust the speed of the motor. Every change to the motor is sent to Bluemix in the form of an MQTT message that is displayed in the app. 
+
+You can monitor the motor behavior by using the default dashboard cards. After setup of the card to read the speed event (d.speed), you can watch the chart in real-time how the values get updated with every event change coming in from the app. 
 
 It's actually going in both directions, events from the Node-Red app to the IBM IoT cloud and vice versa.
 
@@ -92,6 +98,7 @@ As part of this journey, you will:
         }`
 
 **More detailed instructions can be followed at: [https://github.com/IBM/manage-control-device-node-red](https://github.com/IBM/manage-control-device-node-red)**
+
 ## Related links
 
 [https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform](https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform)
