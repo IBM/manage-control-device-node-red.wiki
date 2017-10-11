@@ -30,7 +30,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 * Adding more shortly
 
 ## Flow
-![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/simulate-iot.png) 
+![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/steps-architecture.png) 
 
 ## Architecture
 **_IMPORTANT_: For more detailed step-by-step instructions, please make sure you visit the README.md page on the [Github repo](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md).**
