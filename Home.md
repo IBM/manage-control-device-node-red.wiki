@@ -2,20 +2,13 @@
 Node-Red manage and control IoT device and its data.
 
 ## Short Description
-Build an IoT project and expand it to a real business using IBM Bluemix services and leverage the IoT platform to proactively maintain it. This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as it stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring.
+Build an IoT project and expand it to a real business using IBM Bluemix services and leverage the IoT platform to proactively maintain it. 
 
 ## Offering Type
 * Emerging Technologies
 
 ## Introduction
-
-During a hackathon or at an early stage startup companies usually they start with a sample app such as this and expand to include all other features that makes them different. This sample app will get you started on how to connect devices easily while you're taking care of these hardware. 
-
-This journey take you step-by-step, through the process of connecting devices to Watson IoT Platform, monitoring and acting on device data. This scenario involves a simulated motor device - but pick your device of choice.
-
-We will set up a connected motor that is simulated and use it to send IoT data to Watson Data Platform. No skill level is needed as long as you're determined of accessing the world of fun - the IoT.
-
-This sample code displays a Node-Red based web page that will send commands and receive data. You can check the chart to see the real-time streaming of the device data or you can take it to do some Analytics sampling on the device performance.
+This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as it stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring and streaming of data.
 
 ## Authors
 * [Hovig Ohannessian](https://github.com/hovig)
@@ -27,7 +20,18 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Demo
 * Live demo - [https://simulate-iot.mybluemix.net/motor](https://simulate-iot.mybluemix.net/motor)
+
+## Video
 * [Watch Video](https://youtu.be/TufD9akAaXY)
+
+## Overview
+During a hackathon or at an early stage startup companies usually they start with a sample app such as this and expand to include all other features that makes them different. This sample app will get you started on how to connect devices easily while you're taking care of these hardware. 
+
+This journey take you step-by-step, through the process of connecting devices to Watson IoT Platform, monitoring and acting on device data. This scenario involves a simulated motor device - but pick your device of choice.
+
+We will set up a connected motor that is simulated and use it to send IoT data to Watson Data Platform. No skill level is needed as long as you're determined of accessing the world of fun - the IoT.
+
+This sample code displays a Node-Red based web page that will send commands and receive data. You can check the chart to see the real-time streaming of the device data or you can take it to do some Analytics sampling on the device performance.
 
 ## Flow
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/steps-architecture.png) 
