@@ -27,7 +27,7 @@ This sample code displays a Node-Red based web page that will send commands and 
 
 ## Demo
 * Live demo - [https://simulate-iot.mybluemix.net/motor](https://simulate-iot.mybluemix.net/motor)
-* Adding more shortly
+* [Watch Video](https://youtu.be/TufD9akAaXY)
 
 ## Flow
 ![Architecture design flow](https://github.com/hovig/simulate-iot/blob/master/images/steps-architecture.png) 
