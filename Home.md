@@ -71,42 +71,31 @@ In an actual device the device ID is usually the MAC address of the device. In t
 using a hypothetical MAC address motor1. You may use a different device ID or Type.
 
 In Node-Red, double-click the ibmiot input node in the work area. Change the values of the form to the following:
-• Authentication : Bluemix Service
-• Input Type : Device Event
-• Device Type : All
-• Device Id : All
-• Event : eventData
-• Format : json
-• Name : <no need to update this>
+* Authentication : Bluemix Service
+* Input Type : Device Event
+* Device Type : All
+* Device Id : All
+* Event : eventData
+* Format : json
+* Name : <no need to update this>
 
 If you double-click the ibmiot output node in the work area. Change the values of the form to the following:
-• Authentication : Bluemix Service
-• Output Type : Device Event
-• Device Type : simulate-iot
-• Device Id : xxx
-• Event Type : eventData
-• Format : json
-• Data : {}
-• Name : <no need to update this> 
+* Authentication : Bluemix Service
+* Output Type : Device Event
+* Device Type : simulate-iot
+* Device Id : xxx
+* Event Type : eventData
+* Format : json
+* Data : {}
+* Name : <no need to update this> 
 
-Under the hood of Node-Red, our publishing topic is "iot-2/evt/eventData/fmt/json" and subscribing topic is "iot-2/evt/+/fmt/json". You can launch the IoT platform dashboard and monitor the motor's behavior, you setup a card in Device-Centric Analytics to read the speed event (d.speed) in real-time. 
-
-> For more detailed instructions, visit our project at: [README.md](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md)
-
-[![live-demo](https://github.com/IBM/manage-control-device-node-red/blob/master/images/live-demo-btn.PNG)](https://simulate-iot.mybluemix.net/motor)  [![get-code](https://github.com/IBM/manage-control-device-node-red/blob/master/images/get-code-btn.PNG)](https://github.com/IBM/manage-control-device-node-red)  [![watch-video](https://github.com/IBM/manage-control-device-node-red/blob/master/images/watch-video-btn.PNG)](https://youtu.be/TufD9akAaXY)
-
-It's actually going in both directions, events from the Node-Red app to the IBM IoT cloud and vice versa.
+Under the hood of Node-Red, our publishing topic is `"iot-2/evt/eventData/fmt/json"` and subscribing topic is `"iot-2/evt/+/fmt/json"`. You can launch the IoT platform dashboard and monitor the motor's behavior, you setup a card in Device-Centric Analytics to read the speed event `d.speed` in real-time. 
 
 As part of this journey, you will:
-
 •	Build and deploy a simulated device sample. 
-
 •	Create and deploy a Watson IoT Platform organization.
-
 •	Have the simulated motor device connected to Watson IoT Platform. 
-
 •	Monitor and visualize device data by using the Watson IoT Platform dashboards.
-
 •	Receive the data events in JSON from Cloudant database displayed on the webpage.
 >         {
 >           "d":{
@@ -121,6 +110,9 @@ As part of this journey, you will:
 >           }
 >         }
 
+> For more detailed instructions, visit our project at: [README.md](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md)
+
+[![live-demo](https://github.com/IBM/manage-control-device-node-red/blob/master/images/live-demo-btn.PNG)](https://simulate-iot.mybluemix.net/motor)  [![get-code](https://github.com/IBM/manage-control-device-node-red/blob/master/images/get-code-btn.PNG)](https://github.com/IBM/manage-control-device-node-red)  [![watch-video](https://github.com/IBM/manage-control-device-node-red/blob/master/images/watch-video-btn.PNG)](https://youtu.be/TufD9akAaXY)
 
 ## Related links
 
