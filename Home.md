@@ -92,11 +92,11 @@ If you double-click the ibmiot output node in the work area. Change the values o
 Under the hood of Node-Red, our publishing topic is `"iot-2/evt/eventData/fmt/json"` and subscribing topic is `"iot-2/evt/+/fmt/json"`. You can launch the IoT platform dashboard and monitor the motor's behavior, you setup a card in Device-Centric Analytics to read the speed event `d.speed` in real-time. 
 
 As part of this journey, you will:
-•	Build and deploy a simulated device sample. 
-•	Create and deploy a Watson IoT Platform organization.
-•	Have the simulated motor device connected to Watson IoT Platform. 
-•	Monitor and visualize device data by using the Watson IoT Platform dashboards.
-•	Receive the data events in JSON from Cloudant database displayed on the webpage.
+*	Build and deploy a simulated device sample. 
+*	Create and deploy a Watson IoT Platform organization.
+*	Have the simulated motor device connected to Watson IoT Platform. 
+*	Monitor and visualize device data by using the Watson IoT Platform dashboards.
+*	Receive the data events in JSON from Cloudant database displayed on the webpage.
 >         {
 >           "d":{
 >             "id":"motor1",
@@ -119,6 +119,6 @@ As part of this journey, you will:
 [https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform](https://console.bluemix.net/docs/services/IoT/iotplatform_overview.html#about_iotplatform)
 [https://console.bluemix.net/docs/services/IoT/reference/api.html#api_overview](https://console.bluemix.net/docs/services/IoT/reference/api.html#api_overview)
 [https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=](https://www.coursera.org/learn/developer-iot?cm_mc_uid=&cm_mc_sid_50200000=)
-[https://developer.ibm.com/code/journey/detect-voltage-anomalies-in-household-iot-devices/](https://developer.ibm.com/code/journey/detect-voltage-anomalies-in-household-iot-devices/)
-[https://www.coursera.org/learn/exploring-visualizing-iot-data?cm_mc_uid=&cm_mc_sid_50200000=](https://www.coursera.org/learn/exploring-visualizing-iot-data?cm_mc_uid=&cm_mc_sid_50200000=)
+[https://www.ibm.com/blogs/bluemix/2015/05/arduino-xbee-bluemix-connect-devices-cloud/](https://www.ibm.com/blogs/bluemix/2015/05/arduino-xbee-bluemix-connect-devices-cloud/)
+[https://www.ibm.com/blogs/bluemix/2015/05/led-hello-world-with-spark-core-android-bluemix/](https://www.ibm.com/blogs/bluemix/2015/05/led-hello-world-with-spark-core-android-bluemix/)
 
