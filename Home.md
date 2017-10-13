@@ -75,7 +75,7 @@ You can start and stop the motor and adjust the speed of the motor. Every change
 
 You can monitor the motor behavior by using the default dashboard cards. After setup of the card to read the speed event (d.speed), you can watch the chart in real-time how the values get updated with every event change coming in from the app. 
 
-> ** The content in the blog post here is a high overview of the project. For more detailed instructions can be followed at: [https://github.com/IBM/manage-control-device-node-red](https://github.com/IBM/manage-control-device-node-red)**
+> The content in here may be a high overview of the project. For more detailed instructions can be followed at: [README.md](https://github.com/IBM/manage-control-device-node-red/blob/master/README.md)
 
 [![live-demo](https://github.com/IBM/manage-control-device-node-red/blob/master/images/live-demo-btn.PNG)](https://simulate-iot.mybluemix.net/motor)  [![get-code](https://github.com/IBM/manage-control-device-node-red/blob/master/images/get-code-btn.PNG)](https://github.com/IBM/manage-control-device-node-red)
 
