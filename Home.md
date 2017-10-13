@@ -63,9 +63,9 @@ The data will be sent to the platform. You can check the chart to see the real-t
 ## Blog post 
 Watson IoT Platform provides powerful application access to IoT devices and collecting data to help you rapidly compose analytics applications, visualization dashboards, and mobile IoT apps. 
 
-We will access Bluemix and start a Internet of Things Platform runtime. This service is package that includes Node-Red ran as Node.js, Cloudant and IoT platform. If you already have a service instance running, you can make sure that you use the correct service name and Bluemix space when you proceed through the guides. Or simply you can click on the deploy button in the repo to automatically create the instance with all services for you. You may copy/paste the [https://raw.githubusercontent.com/IBM/manage-control-device-node-red/master/flow/flow.json](Node-Red workflow) in the editor.
+We will access Bluemix and start a Internet of Things Platform runtime. This service is a package that includes Node-Red ran as Node.js, Cloudant and IoT platform. If you already have a service instance running, you can make sure that you use the correct service name and Bluemix space when you proceed through the guides. Or simply you can click on the deploy button in the repo to automatically create the instance with all services for you. You may copy/paste the [Node-Red workflow](https://raw.githubusercontent.com/IBM/manage-control-device-node-red/master/flow/flow.json) in the editor.
 
-Our Node-Red application uses an UI and also it uses an emulator that represents an actual device. This emulator will communicate (MQTT messaging) with Internet of things service the same way an actual device will do. Our emulator is a motor. You can start and stop the motor and adjust the speed from the UI. 
+Our Node-Red application uses an UI and also it uses an emulator that represents an actual device. This emulator will communicate (MQTT messaging) with Internet of things service the same way an actual device will do. It's a motor in our example. You can start and stop the motor and adjust the speed from the UI. 
 
 In an actual device the device ID is usually the MAC address of the device. In the emulator, you are
 using a hypothetical MAC address motor1. You may use a different device ID or Type.
