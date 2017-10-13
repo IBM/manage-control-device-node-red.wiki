@@ -1,14 +1,14 @@
 ## Short Name
-Node-Red manage and control IoT device and its data.
+Manage and control IoT device and its data using Node-Red.
 
 ## Short Description
-Build an IoT project and expand it to a real business using IBM Bluemix services and leverage the IoT platform to proactively maintain it. 
+Learn how to build an application using Node-Red that manages and monitor changes with a device leveraging the IoT platform
 
 ## Offering Type
 * Emerging Technologies
 
 ## Introduction
-This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as it stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring and streaming of data.
+This application will create a simulated motor and use the Watson IoT Platform to monitor changes in the system such as stopping or starting or increasing speed. Use the IoT Platform dashboard as a way to to do continuous monitoring and streaming of data.
 
 ## Authors
 * [Hovig Ohannessian](https://github.com/hovig)
