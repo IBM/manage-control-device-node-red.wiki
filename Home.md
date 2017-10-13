@@ -108,18 +108,18 @@ As part of this journey, you will:
 •	Monitor and visualize device data by using the Watson IoT Platform dashboards.
 
 •	Receive the data events in JSON from Cloudant database displayed on the webpage.
-        `{
-          "d":{
-            "id":"motor1",
-            "ts":1507477920588,
-            "ay":1.424,
-            "running":true,
-            "rpm":1.5,
-            "speed":"1",
-            "timestamp":"Sun, 08 Oct 2017 15:52:00 GMT",
-            "msgCount":1
-          }
-        }`
+        `{`
+          `"d":{`
+            `"id":"motor1",`
+            `"ts":1507477920588,`
+            `"ay":1.424,`
+            `"running":true,`
+            `"rpm":1.5,`
+            `"speed":"1",`
+            `"timestamp":"Sun, 08 Oct 2017 15:52:00 GMT",`
+            `"msgCount":1`
+          `}`
+        `}`
 
 
 ## Related links
