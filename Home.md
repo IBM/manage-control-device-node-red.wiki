@@ -22,7 +22,7 @@ This application will create a simulated motor and use the Watson IoT Platform t
 * Live demo - [https://simulate-iot.mybluemix.net/motor](https://simulate-iot.mybluemix.net/motor)
 
 ## Video
-* [Watch Video](https://youtu.be/TufD9akAaXY)
+* Watch Video - [https://youtu.be/TufD9akAaXY](https://youtu.be/TufD9akAaXY)
 
 ## Overview
 During a hackathon or at an early stage startup companies usually they start with a sample app such as this and expand to include all other features that makes them different. This sample app will get you started on how to connect devices easily while you're taking care of these hardware. 
