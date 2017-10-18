@@ -43,7 +43,11 @@ The data will be sent to the platform. You can check the chart to see the real-t
 
 2. After the deploy, open the simulate-iot app url and copy/paste the [json flow](https://github.com/IBM/manage-control-device-node-red/blob/master/flow/flow.json) in the app editor at https://YOUR_APP_NAME.mybluemix.net/red (i.e. https://simulate-iot.mybluemix.net/red)
 
-3. Monitor and visualize device data by using the Watson IoT Platform dashboards
+3. Save device data by using the Watson IoT Platform dashboards and Cloudant
+
+4. Inject IoT data into the IoT Platform
+
+5. Monitor and visualize device data by using the Watson IoT Platform dashboards
 
 > Make sure you can see the Internet of Things Platform and Cloudant services available in your Bluemix: Dashboard -> Connections
 
